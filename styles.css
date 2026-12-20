@@ -20,3 +20,29 @@
 @media(max-width:850px){.philosophy-values{grid-template-columns:repeat(2,1fr)}.philosophy-values div{border-bottom:1px solid #ddd8cc}.philosophy-values div:nth-child(even){border-right:0}.philosophy-values div:last-child{grid-column:1/-1;border-bottom:0}}
 @media(max-width:620px){.philosophy-intro{grid-template-columns:1fr;gap:12px}.philosophy-values{grid-template-columns:1fr}.philosophy-values div,.philosophy-values div:nth-child(even){border-right:0;min-height:125px}.philosophy-values div:last-child{grid-column:auto}.philosophy-close strong{font-size:26px}}
 .hero{background-image:url('https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=2200&q=85')}.hotel-img{background-image:url('https://images.unsplash.com/photo-1551958219-acbc595e8f33?auto=format&fit=crop&w=1200&q=85')}
+
+body{background:#071a2b;color:#f3f5f4}
+.section{background:#0b2133}
+.section h2,.coach h2,.contact h2,.gallery-intro h2{color:#f3f5f4}
+.section p,.section .muted,.gallery-intro p{color:#c3cdd0}
+.kicker{color:#d4b779}
+.cards{border-color:#314451}
+.cards article{border-color:#314451}
+.cards i{color:#d4b779}
+.cards h3{color:#f3f5f4}
+.coach{background:#0b2133}
+.coach blockquote{background:#102c40;color:#f3f5f4;box-shadow:none}
+.coach blockquote small{color:#d4b779}
+.coach-actions .under{color:#f3f5f4}
+.gallery-grid figcaption{color:#c3cdd0}
+.gallery-grid img{border:1px solid #314451}
+.contact{background:#081827}
+.contact hr{border-top-color:#314451}
+.contact h3{color:#f3f5f4}
+.contact p a{color:#d9c58f}
+.notice{color:#d4b779!important}
+.under{color:#f3f5f4}
+.philosophy{background:#102a3e}
+.philosophy-values{border-color:#314451}
+.philosophy-values div{border-color:#314451}
+.philosophy-values h3,.philosophy-close strong{color:#f3f5f4}
